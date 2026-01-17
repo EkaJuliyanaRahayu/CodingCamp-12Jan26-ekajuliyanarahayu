@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind CSS CDN (yang benar) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+    <title>Portofolio</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul class="flex justify-center space-x-6 p-4 bg-gray-100 text-gray-800">
+                <li><a href="index.html" class="hover:text-blue-600">Home</a></li>
+                <li><a href="profile.html" class="hover:text-blue-600">My Profile</a></li>
+                <li><a href="projects.html" class="hover:text-blue-600">Portofolio</a></li>
+                <li><a href="massageUs.html" class="hover:text-blue-600">Message Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section id="hero" class="px-12 py-16">
+        <div class="max-w-2xl px-8">
+            <h1 class="text-6xl font-bold text-gray-800">Welcome to Technical company</h1>
+            <p class="text-lg text-gray-600 mt-4">Explore projects and get to know more about me.</p>
+        </div>
+        <img src="./assets/company.jpg" alt="Hero Image" class="w-55 mt-8 rounded-lg shadow-lg">
+    </section>
+
+    <hr class="h-1 bg-gray-300 border-0" />
+
+    <section>
+
+        <h1 class="text-2xl font-bold mb-6 py-4">Our Headquarter</h1>
+
+        <div class="container flex flex-row py-5  gap-20
+">
+             <div class="item1 flex flex-col items-center gap-2">
+            <img src="./assets/bundaran HI.jpg" alt="Jakarta" class="w-20 h-20 object-cover rounded-full shadow-md">
+            <p>Jakarta</p>
+        </div>
+
+            <div class="item2 flex flex-col items-center gap-2">
+               <img src="./assets/Braga street.jpg" alt="Bandung" class="w-20 h-20 object-cover rounded-full shadow-md">
+                    <p> Bandung</p>
+            </div>
+
+            <div class="item3 flex flex-col items-center gap-2">
+                <img src="./assets/Surabaya.jpg" alt="Surabaya" class="w-20 h-20 object-cover rounded-full shadow-md">
+                    <p> Surabaya</p>
+            </div>
+
+        
+        </div>
+    </section>
+
+
+
+
+
+    
+    <footer class="bg-gray-100 text-center p-4 mt-10">
+        <p class="text-gray-600">&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+
+
+    <script src="./js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+.circle {
+  width: 80px;
+  height: 80px;
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 50%;
+}
+
+
+.title-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* horizontal center */
+    justify-content: center; /* vertical center */
+    text-align: center;
+    min-height: 150px; /* tinggi container bisa diatur */
+}
+
+/* Form styling */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Radio buttons */
+input[type="radio"] {
+    margin-right: 5px;
+    margin-left: 10px;
+}
+
+/* Button */
+button[type="submit"] {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #1d4ed8; /* biru */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #2563eb; /* biru lebih terang */
+}
+
+/* Hasil pesan */
+#form-result {
+    max-width: 600px;
+    margin: 20px auto 50px auto;
+    background-color: #e0e7ff; /* biru pucat */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#form-result h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #1e40af;
+}
